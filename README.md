@@ -1,4 +1,12 @@
-# Николаевск-на-Амуре. Советские годы — сайт
+# Николаевск-на-Амуре · Советские годы
+
+[![Николаевск-на-Амуре](poster.svg)](https://wolfiejustfine.github.io/nikolaevsk-sovet/)
+
+**[Открыть летопись](https://wolfiejustfine.github.io/nikolaevsk-sovet/)** · [Карта города](https://wolfiejustfine.github.io/nikolaevsk-sovet/map.html) · [Викторины](https://wolfiejustfine.github.io/nikolaevsk-sovet/play.html)
+
+События, люди и повседневная жизнь Николаевска-на-Амуре и района с 1918 по 1991 год. Начните с любого года или выберите главу.
+
+## Локальный запуск
 
 Статический сайт: открывается двойным щелчком по `index.html`, сервер и база не нужны.
 Для публикации достаточно загрузить папку `_site` на любой хостинг (GitHub Pages, Cloudflare Pages и т. п.).
